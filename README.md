@@ -10,7 +10,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alanzink1)
 [![Portfólio](https://img.shields.io/badge/portf%C3%B3lio-devalanrodrigues.com.br-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://devalanrodrigues.com.br)
-[![Status](https://img.shields.io/badge/status-open%20to%20work%20%C2%B7%20Java%20J%C3%BAnior-22C55E?style=for-the-badge)](#-post-candidatura)
+[![Foco](https://img.shields.io/badge/foco-evoluindo%20para%20Java-22C55E?style=for-the-badge)](#-post-contato)
 
 </div>
 
@@ -18,15 +18,15 @@
 > Escolha como quer me conhecer — cada caminho leva a um lugar diferente:
 
 <details>
-<summary>⏱️ <b>Sou recrutador(a) e tenho 30 segundos</b></summary>
+<summary>⏱️ <b>Tenho 30 segundos — resumo executivo</b></summary>
 
 <br/>
 
 | | |
 |---|---|
-| 🎯 **Buscando** | Desenvolvedor **Java Júnior** — remoto (Brasil) ou híbrido em Sorocaba e região |
+| 🎯 **Foco atual** | Evoluir o back-end para **Java + Spring Boot**, construindo em público |
 | 💼 **Hoje** | Full-Stack na **DJSYSTEM** desde mar/2025, liderando o **DJCER**, ERP web para gestão de cerâmicas |
-| ⚡ **Diferencial** | **Angular profissional** — a maioria dos júniores Java não tem front-end de verdade. Eu tenho. |
+| ⚡ **Diferencial** | **Angular profissional** — front-end de verdade, não só back-end de estudo. |
 | 🧱 **Base real** | APIs REST · SQL · modelagem relacional · otimização de consultas · regras de negócio complexas |
 | ☕ **Java** | POO e Collections em estudo sólido, com projetos públicos. Spring Boot em construção — **sem fingir experiência que não tenho** |
 | 🎓 **Formação** | Técnico em Desenvolvimento de Sistemas — ETEC Sales Gomes (2024) |
@@ -95,8 +95,8 @@ Accept: application/json
     "honestidade": "não declaro experiência que não tenho. Nem aqui, nem em entrevista."
   },
   "superpoder": "entender a regra de negócio antes de abrir o editor",
-  "status": "open_to_work",
-  "proxima_versao": "Java Júnior"
+  "status": "em_evolucao",
+  "proxima_versao": "back-end Java"
 }
 ```
 
@@ -177,19 +177,18 @@ A regra do jogo que eu me dei: **uma missão pequena por dia, terminável numa s
 
 ---
 
-## `POST /candidatura`
+## `POST /contato`
 
 ```http
-POST /candidatura HTTP/1.1
+POST /contato HTTP/1.1
 Content-Type: application/json
 
 {
-  "vaga": "Desenvolvedor Java Júnior",
-  "modelo": "remoto (Brasil) ou híbrido em Sorocaba e região",
-  "o_que_voce_ganha": [
+  "assunto": "tecnologia, projetos e boas conversas sobre software",
+  "o_que_voce_encontra": [
     "Angular profissional desde o primeiro dia",
     "base de back-end e SQL de quem já opera sistema real",
-    "um júnior que sabe o que é usuário, prazo e regra de negócio",
+    "alguém que sabe o que é usuário, prazo e regra de negócio",
     "evolução em Java acontecendo em público, commit a commit"
   ]
 }
@@ -207,5 +206,5 @@ Content-Type: application/json
 <!--
   🥚 Easter egg 3 de 3: você leu o arquivo inteiro, incluindo os comentários.
   É exatamente esse tipo de atenção que eu levo para code review.
-  Se você é recrutador(a) e chegou até aqui: a gente já se entendeu. Me chama.
+  Se você chegou até aqui, a gente já se entendeu. Me chama pra conversar.
 -->

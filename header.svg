@@ -36,9 +36,9 @@
   <g class="mono" font-size="21">
     <text class="line l1" x="42" y="96" fill="#22d3ee">$ whoami</text>
     <text class="line l2" x="42" y="132" fill="#f8fafc" font-size="34" font-weight="700">Alan Rodrigues</text>
-    <text class="line l3" x="42" y="168" fill="#c4b5fd">Full-Stack Developer → Java Júnior em construção</text>
+    <text class="line l3" x="42" y="168" fill="#c4b5fd">Full-Stack Developer · evoluindo para Java</text>
     <text class="line l4" x="42" y="206" fill="#94a3b8" font-size="18">Angular em produção · APIs REST · SQL · ERP de verdade, com usuário de verdade</text>
-    <text class="line l5" x="42" y="248" fill="#4ade80" font-size="18">$ status --open-to-work "Java Júnior · remoto BR · Sorocaba e região"</text>
+    <text class="line l5" x="42" y="248" fill="#4ade80" font-size="18">$ status --foco "Java + Spring Boot · um pedaço por dia"</text>
     <rect class="cursor" x="42" y="264" width="12" height="22" fill="#22d3ee"/>
   </g>
 </svg>
