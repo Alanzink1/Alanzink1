@@ -198,7 +198,7 @@ Content-Type: application/json
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vamos%20conversar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alanzink1)
-[![E-mail](https://img.shields.io/badge/e--mail-contato%40devalanrodrigues.com.br-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contato@devalanrodrigues.com.br)
+[![E-mail](https://img.shields.io/badge/e--mail-alanrod.contato%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alanrod.contato@gmail.com)
 
 <sub>Feito à mão, sem gerador de README — ironicamente, por alguém que já fez um gerador de README.</sub>
 
