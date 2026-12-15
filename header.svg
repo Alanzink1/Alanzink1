@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Alan Rodrigues — terminal">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070d"/>
+      <stop offset=".55" stop-color="#130a24"/>
+      <stop offset="1" stop-color="#04141c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a855f7"/>
+      <stop offset=".5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#4ade80"/>
+    </linearGradient>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .line{opacity:0;animation:show .01s forwards}
+      .l1{animation-delay:.2s}.l2{animation-delay:.9s}.l3{animation-delay:1.6s}.l4{animation-delay:2.3s}.l5{animation-delay:3s}
+      @keyframes show{to{opacity:1}}
+      .cursor{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .scan{animation:scan 5s linear infinite}
+      @keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(320px)}}
+      .pulse{animation:pulse 2.2s ease-in-out infinite}
+      @keyframes pulse{50%{opacity:.25}}
+    </style>
+  </defs>
+  <rect width="1000" height="300" rx="18" fill="url(#bg)"/>
+  <rect class="scan" x="0" y="0" width="1000" height="26" fill="#22d3ee" opacity=".045"/>
+  <rect x="1" y="1" width="998" height="298" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".55"/>
+  <circle cx="34" cy="34" r="7" fill="#f87171"/>
+  <circle cx="58" cy="34" r="7" fill="#facc15"/>
+  <circle cx="82" cy="34" r="7" fill="#4ade80"/>
+  <text x="112" y="40" class="mono" font-size="15" fill="#94a3b8">alan@sorocaba: ~/quem-e-esse-dev</text>
+  <circle class="pulse" cx="936" cy="34" r="6" fill="#4ade80"/>
+  <text x="950" y="40" class="mono" font-size="14" fill="#4ade80">ONLINE</text>
+
+  <g class="mono" font-size="21">
+    <text class="line l1" x="42" y="96" fill="#22d3ee">$ whoami</text>
+    <text class="line l2" x="42" y="132" fill="#f8fafc" font-size="34" font-weight="700">Alan Rodrigues</text>
+    <text class="line l3" x="42" y="168" fill="#c4b5fd">Full-Stack Developer → Java Júnior em construção</text>
+    <text class="line l4" x="42" y="206" fill="#94a3b8" font-size="18">Angular em produção · APIs REST · SQL · ERP de verdade, com usuário de verdade</text>
+    <text class="line l5" x="42" y="248" fill="#4ade80" font-size="18">$ status --open-to-work "Java Júnior · remoto BR · Sorocaba e região"</text>
+    <rect class="cursor" x="42" y="264" width="12" height="22" fill="#22d3ee"/>
+  </g>
+</svg>
